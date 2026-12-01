@@ -16,7 +16,8 @@ prepend_keymap = [
   # Other plugins
   { on = "z",         run = "plugin zoxide-cust",          desc = "Jump to a directory via zoxide" },
   { on = "Z",         run = "plugin fzf",                  desc = "Jump to a file/directory via fzf" },
-  { on = "f",         run = "plugin jump-to-char",         desc = "Jump to char" },
+  { on = "f",         run = "filter",                      desc = "Filter files/dirs." },
+  # { on = "f",         run = "plugin jump-to-char",         desc = "Jump to char" },
   { on = "n",         run = "plugin relative-motions",     desc = "Trigger a new relative motion" },
   # { on = "b",         run = "plugin bunny",                desc = "Run bunny"},
   { on = "b",         run = "plugin whoosh jump_by_key",   desc = "Whoosh bookmarks" },
