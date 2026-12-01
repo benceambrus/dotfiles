@@ -1,4 +1,4 @@
-Host github
+Host github github.com
     User git
     HostName github.com
     IdentityFile ~/.ssh/keys/github
@@ -27,4 +27,8 @@ Host bme-nas
     Port 3233
     User ambrus
     IdentityFile ~/.ssh/keys/bme-nas
+
+Host gpsmet
+    HostName 152.66.5.152
+    User rozsa
 
