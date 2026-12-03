@@ -29,6 +29,12 @@ Host bme-nas
     IdentityFile ~/.ssh/keys/bme-nas
 
 Host gpsmet
+<<<<<<< Updated upstream
     HostName 152.66.5.152
     User rozsa
+=======
+    HostName gpsmet.geod.bme.hu
+    User rozsa
+    IdentityFile ~/.ssh/keys/rozsa_gpsmet
+>>>>>>> Stashed changes
 
