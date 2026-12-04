@@ -30,6 +30,7 @@
     "sideBar.border": "default",
     "panel.border": "default",
   },
+  "files.simpleDialog.enable": true,
   // Custom UI settings
   "custom-ui-style.font.monospace": "FiraCode Nerd Font",
   // "custom-ui-style.font.sansSerif": "FiraCode Nerd Font",
