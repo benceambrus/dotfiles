@@ -93,7 +93,7 @@
     "interpreterPath": "C:/Program Files/AutoHotkey/v1.1.36.02/AutoHotkeyU64.exe"
   },
   // Mise
-  "mise.configureExtensionsAutomatically": true
+  "mise.configureExtensionsAutomatically": true,
   // Remote platforms
   "remote.SSH.remotePlatform": {
     "bme-radar": "linux"
