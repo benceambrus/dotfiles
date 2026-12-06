@@ -9,6 +9,15 @@
   "border": true,
   "border_width": 6,
   "border_offset": -1,
+    "animation": {
+      "enabled": true,
+      "duration": 200,
+      "fps": 60,
+      "style": {
+	"movement": "EaseOutSine",
+	"transparency": "Linear"
+      }
+  },
   "manage_rules": [
     {
       "kind": "Exe",
