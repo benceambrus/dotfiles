@@ -97,6 +97,9 @@ config.keys = {
 	-- Command palette
 	{ mods = "LEADER", key = "p", action = wezterm.action.ActivateCommandPalette },
 
+    -- Zoom in/out
+    { mods = "CTRL", key = "ó", action = wezterm.action.IncreaseFontSize },
+
 	-- Tabs
 	{ mods = "LEADER", key = "c", action = wezterm.action.SpawnTab("CurrentPaneDomain") },
 	{ mods = "LEADER", key = "n", action = wezterm.action.ActivateTabRelative(1) },
