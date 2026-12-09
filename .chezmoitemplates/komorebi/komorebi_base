@@ -9,7 +9,8 @@
   "border": true,
   "border_width": 6,
   "border_offset": -1,
-    "animation": {
+  {{- if eq .chezmoi.hostname "home-desktop" }}
+  "animation": {
       "enabled": true,
       "duration": 200,
       "fps": 60,
@@ -18,6 +19,7 @@
 	"transparency": "Linear"
       }
   },
+  {{- end }}
   "manage_rules": [
     {
       "kind": "Exe",

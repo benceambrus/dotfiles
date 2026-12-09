@@ -97,5 +97,6 @@
   // Remote platforms
   "remote.SSH.remotePlatform": {
     "bme-radar": "linux"
-  }
+  },
+  "dev.containers.mountWaylandSocket": false
 }
