@@ -99,50 +99,30 @@
     "key": "ctrl+w oem_minus",
     "command": "editor.action.fontZoomOut"
   },
-  // Combine page jumps with zz (center view)
+  // Page jumps.
   {
     "key": "ctrl+d",
-    "command": "runCommands",
-    "when": "editorTextFocus && neovim.mode != 'insert'",
-    "args": {
-      "commands": [
-        "vscode-neovim.ctrl-d",
-        { "command": "vscode-neovim.send", "args": "zz" }
-      ]
-    }
+    "command": "vscode-neovim.send", 
+    "when": "editorTextFocus && neovim.init && neovim.mode != 'insert'",
+    "args": "<C-d>"
   },
   {
     "key": "ctrl+u",
-    "command": "runCommands",
-    "when": "editorTextFocus && neovim.mode != 'insert'",
-    "args": {
-      "commands": [
-        "vscode-neovim.ctrl-u",
-        { "command": "vscode-neovim.send", "args": "zz" }
-      ]
-    }
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && neovim.mode != 'insert'",
+    "args": "<C-u>"
   },
   {
     "key": "ctrl+b",
-    "command": "runCommands",
-    "when": "editorTextFocus && neovim.mode != 'insert'",
-    "args": {
-      "commands": [
-        "vscode-neovim.ctrl-b",
-        { "command": "vscode-neovim.send", "args": "zz" }
-      ]
-    }
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && neovim.mode != 'insert'",
+    "args": "<C-b>"
   },
   {
     "key": "ctrl+f",
-    "command": "runCommands",
-    "when": "editorTextFocus && neovim.mode != 'insert'",
-    "args": {
-      "commands": [
-        "vscode-neovim.ctrl-f",
-        { "command": "vscode-neovim.send", "args": "zz" }
-      ]
-    }
+    "command": "vscode-neovim.send",
+    "when": "editorTextFocus && neovim.init && neovim.mode != 'insert'",
+    "args": "<C-f>"
   },
   // Which key
   {
