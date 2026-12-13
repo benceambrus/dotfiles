@@ -28,6 +28,12 @@ Host bme-nas
     User ambrus
     IdentityFile ~/.ssh/keys/bme-nas
 
+Host bme-nas-vpn
+    HostName 10.66.5.200
+    Port 3233
+    User ambrus
+    IdentityFile ~/.ssh/keys/bme-nas
+
 Host gpsmet
     HostName 152.66.5.152
     User rozsa
