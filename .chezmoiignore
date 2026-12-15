@@ -1,3 +1,5 @@
+README.md
+
 # On Linux ignore:
 {{ if eq .chezmoi.os "linux" }}
 .chezmoiscripts/windows/**

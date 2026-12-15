@@ -1,2 +1,6 @@
---theme="Solarized (light)"
+# Set the theme (ANSI colors with muted line numbers)
+--theme="ansi-muted-numbers"
+
+# Show line numbers, Git modifications and file header (but no grid)
+--style="numbers,changes,header"
 

@@ -13,7 +13,7 @@ args = ["--wait", "--diff"]
 
 [merge]
 command = "nvim"
-args = ["-d", "{{ "{{" }} .Destination {{ "}}" }}", "{{ "{{" }} .Target {{ "}}" }}"]
+args = ["-d", "{{ "{{" }} .Destination {{ "}}" }}", "{{ "{{" }} .Source {{ "}}" }}", "{{ "{{" }} .Target {{ "}}" }}"]
 
 [cd]
 {{- if eq .chezmoi.os "windows" }}

@@ -27,21 +27,11 @@ config.launch_menu = {
 }
 
 -- Color Scheme
-local color_scheme_dirs = { "~/.config/wezterm/colors" }
+config.color_scheme_dirs = { "~/.config/wezterm/colors" }
 -- Change automatically based on OS mode
-{{- if eq .chezmoi.hostname "bme-desktop" }}
 local light_colorscheme = "Everforest Light (Medium)"
 local dark_colorscheme = "Everforest Dark (Medium)"
-{{ else if eq .chezmoi.hostname "home-desktop" }}
-local light_colorscheme = "Everforest Light (Medium)"
-local dark_colorscheme = "Everforest Dark (Medium)"
-{{ else if eq .chezmoi.hostname "home-laptop" }}
-local light_colorscheme = "Everforest Light (Medium)"
-local dark_colorscheme = "Everforest Dark (Gogh)"
-{{ else if eq .chezmoi.hostname "bme-laptop" }}
-local light_colorscheme = "Everforest Light (Medium)"
-local dark_colorscheme = "Everforest Dark (Gogh)"
-{{- end }}
+
 local function get_appearance()
 	if wezterm.gui then
 		return wezterm.gui.get_appearance()
@@ -56,7 +46,10 @@ local function scheme_for_appearance(appearance)
 		return light_colorscheme
 	end
 end
-config.color_scheme = scheme_for_appearance(get_appearance())
+
+local appearance = get_appearance()
+local is_dark = appearance:find("Dark") ~= nil
+config.color_scheme = scheme_for_appearance(appearance)
 
 -- Font settings
 config.font_size = 11
@@ -75,21 +68,33 @@ config.tab_bar_at_bottom = true
 config.colors = {
 	-- Tab bar
 	tab_bar = {
-		background = "#282828",
+		background = is_dark and "#232a2e" or "#efebd4",
 		active_tab = {
-			bg_color = "ffffff",
-			fg_color = "fe8019",
+            bg_color = is_dark and "#a7c080" or "#8da101",
+            fg_color = is_dark and "#2d353b" or "#fdf6e3",
 			intensity = "Bold",
 		},
 		inactive_tab = {
-			bg_color = "#c7c7c7",
-			fg_color = "#000000",
+			bg_color = is_dark and "#343f44" or "#f4f0d9",
+			fg_color = is_dark and "#9da9a0" or "#939f91",
+		},
+		inactive_tab_hover = {
+			bg_color = is_dark and "#3d484d" or "#e6e2cc",
+			fg_color = is_dark and "#d3c6aa" or "#5c6a72",
+		},
+		new_tab = {
+			bg_color = is_dark and "#232a2e" or "#efebd4",
+			fg_color = is_dark and "#9da9a0" or "#939f91",
+		},
+		new_tab_hover = {
+			bg_color = is_dark and "#3d484d" or "#e6e2cc",
+			fg_color = is_dark and "#d3c6aa" or "#5c6a72",
 		},
 	},
 }
 
 -- Keybinds
-config.leader = { mods = "CTRL", key = "w", timeout_milliseconds = 2000 }
+config.leader = { mods = "CTRL", key = "t", timeout_milliseconds = 2000 }
 config.keys = {
 	-- Launcher
 	{ mods = "LEADER", key = "L", action = wezterm.action.ShowLauncher },
