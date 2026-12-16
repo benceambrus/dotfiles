@@ -12,6 +12,14 @@
       "rev": "221ce6b2d999187044529f49da6554a92f740a96",
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
+    "mini.files": {
+      "rev": "bf671396edd8b462c98044376582bb3a2ce79a80",
+      "src": "https://github.com/nvim-mini/mini.files"
+    },
+    "mini.tabline": {
+      "rev": "49575f2d8059361d4560ed8c2a3d25379caa611f",
+      "src": "https://github.com/nvim-mini/mini.tabline"
+    },
     "nvim-web-devicons": {
       "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
