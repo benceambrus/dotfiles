@@ -1,6 +1,6 @@
 [colors]
 ansi = [
-	'#475258',
+    '#56635f', # was #475258 (optional, helps "black" usages)
 	'#e67e80',
 	'#a7c080',
 	'#dbbc7f',
@@ -11,7 +11,7 @@ ansi = [
 ]
 background = '#2d353b'
 brights = [
-	'#475258',
+    '#859289', # was #475258  <- main fix (DarkGray/bright-black)
 	'#e67e80',
 	'#a7c080',
 	'#dbbc7f',
