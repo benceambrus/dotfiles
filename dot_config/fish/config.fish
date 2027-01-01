@@ -10,6 +10,9 @@ if command -q bat
     set -x SYSTEMD_PAGER "bat -l syslog -p"
 end
 
+# Let less/bat pass through Nerd Font private-use glyphs instead of showing <U+F023>
+set -x LESSUTFCHARDEF "E000-F8FF:p,F0000-FFFFD:p,100000-10FFFD:p"
+
 # Starship prompt
 # starship init fish | source
 

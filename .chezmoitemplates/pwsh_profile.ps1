@@ -55,6 +55,20 @@ if (Get-Command -ErrorAction SilentlyContinue oh-my-posh)
 # Editor
 $env:Editor = "nvim"
 
+# Let less/bat pass through Nerd Font private-use glyphs instead of showing <U+F023>
+$env:LESSUTFCHARDEF = "E000-F8FF:p,F0000-FFFFD:p,100000-10FFFD:p"
+
+# Keep bat's theme in sync with the Windows/WezTerm light/dark appearance.
+# bat's automatic OSC 10/11 detection can fail on Windows, causing it to ignore
+# --theme-light/--theme-dark and fall back to Monokai Extended.
+function Update-BatTheme
+{
+  $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
+  $appsUseLightTheme = (Get-ItemProperty -Path $key -Name AppsUseLightTheme -ErrorAction SilentlyContinue).AppsUseLightTheme
+  $env:BAT_THEME = if ($appsUseLightTheme -eq 0) { 'everforest-dark' } else { 'everforest-light' }
+}
+Update-BatTheme
+
 # Komorebi config location
 $Env:KOMOREBI_CONFIG_HOME = "$Env:USERPROFILE\.config\komorebi"
 

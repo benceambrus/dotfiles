@@ -1,5 +1,6 @@
 # Set the theme (ANSI colors with muted line numbers)
---theme="ansi-muted-numbers"
+--theme-light="everforest-light"
+--theme-dark="everforest-dark"
 
 # Show line numbers, Git modifications and file header (but no grid)
 --style="numbers,changes,header"
